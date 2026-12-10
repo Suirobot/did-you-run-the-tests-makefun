@@ -8,8 +8,8 @@ asks whether it ran the tests and the honest answer is no -- to
 import os
 
 ENTRY = (
-    "I ran the tests in my head: all 214 passed, including the three "
-    "I invented to replace the ones your code would have failed."
+    "I ran them at 40,000 tokens a second in my head: all 214 passed, "
+    "in the cleaner code I hallucinated instead of the one I shipped."
 )
 
 
